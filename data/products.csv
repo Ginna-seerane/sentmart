@@ -1,0 +1,4 @@
+id,name,price,category,image
+1,Wireless Headphones,120,Electronics,assets/product_images/headphones.jpg
+2,Running Shoes,80,Fashion,assets/product_images/shoes.jpg
+3,Smart Watch,150,Electronics,assets/product_images/watch.jpg
